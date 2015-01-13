@@ -1,6 +1,5 @@
 # Home
 
-***
 
 Public-Works is a android application for collection of data on government facilities.
 This project is still in development.
@@ -9,7 +8,6 @@ You can find its current design [here][1].
 
 ## Quick Navigation
 
-***
 + ### About
 Check out our About page [here][2]
 
